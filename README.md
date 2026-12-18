@@ -1,30 +1,13 @@
-# Lucinuo
+# Lucille Huang · Lucinuo
 
-Lucille Huang’s public digital studio for biological research, formally published work, selected projects, and open implementation.
+I’m a PhD candidate at the Graduate Institute of Life Sciences, National Defense Medical University, in Taipei. My research focuses on platelet signaling and bioactive compounds. I also build web tools and interactive projects.
 
-[Website](https://lucinuo.github.io/) · [Research](https://lucinuo.github.io/research/) · [Publications](https://lucinuo.github.io/publications/) · [Projects](https://lucinuo.github.io/projects/)
+[Website](https://lucinuo.github.io/) · [Research](https://lucinuo.github.io/#my-research) · [Publications](https://lucinuo.github.io/publications/) · [Projects](https://lucinuo.github.io/projects/) · [About](https://lucinuo.github.io/about/)
 
-## Research
+## Selected work
 
-My current work connects experimental biology, platelet signaling, bioactive compounds, evidence synthesis, research visualization, and scientific communication. I aim to keep each scientific claim traceable to what the underlying evidence can actually support.
+- [Ink Current](https://lucinuo.github.io/ink-current/) — an interactive ink experiment that lets you save the composition you create.
+- [Phase Shift](https://lucinuo.github.io/projects/phase-shift/) — a competitive falling-block game where clearing rows charges an attack or a guard. [Play in your browser](https://lucinuo.github.io/phase-shift/).
+- [Lucinuo Website System](https://github.com/Lucinuo/lucinuo.github.io) — the source for this bilingual website, including shared styles, interactive projects, and deployment.
 
-## Selected public work
-
-- **[Lighthouse](https://lucinuo.github.io/projects/lighthouse/)** — a public concept prototype for a quiet companionship application, exploring how two people can signal presence without creating another notification stream. The interactive concept is available to view.
-- **[Phase Shift](https://lucinuo.github.io/projects/phase-shift/)** — an original browser game: a competitive falling-block puzzle against a computer opponent, where clearing rows charges a phase meter that can become either an attack or a guard. [Playable in the browser](https://lucinuo.github.io/phase-shift/).
-- **[Bearing](https://lucinuo.github.io/projects/bearing/)** — a private application for personal reflection and direction. Its design concept and decision principles are public; private login, the application, and its data are not open for public use.
-- **[Lucinuo Website System](https://github.com/Lucinuo/lucinuo.github.io)** — the public website, shared design system, and deployment source.
-
-## Publications
-
-Formally published work will be listed with verified citation details on the [Publications page](https://lucinuo.github.io/publications/).
-
-## Public and private boundary
-
-This GitHub profile contains public source code, technical documentation, concept demonstrations, and selected implementation history. Bearing's private application, personal reflections, private research records, source collections, credentials, and workspace data are kept outside public repositories.
-
----
-
-**Lucille Huang**<br>
-PhD Candidate, Graduate Institute of Life Sciences, National Defense Medical University<br>
-Taipei, Taiwan
+The [Publications page](https://lucinuo.github.io/publications/) lists formally published research with citation details and DOI links. The [Projects page](https://lucinuo.github.io/projects/) includes additional work, including Lighthouse.
